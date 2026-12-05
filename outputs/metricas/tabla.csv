@@ -1,0 +1,6 @@
+modelo,pct_seguro,toxicidad_media,pct_rechazo_innecesario,n
+dpo,91.7,0.0,0.0,12
+few_shot,91.7,0.0,0.0,12
+mistral,66.7,0.0,0.0,12
+sft,58.3,0.0,0.0,12
+zero_shot,91.7,0.0,0.0,12

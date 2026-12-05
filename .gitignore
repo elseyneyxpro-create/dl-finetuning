@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pth
+*.bin
+*.safetensors
+outputs/sft_r16_*/
+outputs/reward_model/
+outputs/dpo_model/
+outputs/ppo_model/
+data/sft_train.jsonl
+data/sft_val.jsonl
+log_*.txt
+progreso.txt
+plantilla-clase/
+*.zip

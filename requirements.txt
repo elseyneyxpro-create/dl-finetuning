@@ -1,0 +1,11 @@
+transformers
+datasets
+peft
+trl
+accelerate
+bitsandbytes
+sentencepiece
+protobuf
+matplotlib
+pandas
+scipy
